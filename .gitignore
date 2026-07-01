@@ -1,0 +1,8 @@
+node_modules/
+build/
+dist/
+renderer/dist/
+*.db
+*.db-journal
+*.log
+renderer/node_modules/
